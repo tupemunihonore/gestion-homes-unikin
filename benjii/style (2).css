@@ -1,0 +1,49 @@
+.corps{
+    background-color: transparent;
+    padding: 30px;
+    width: 420px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+body{
+    background-image: url(unikin.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border-radius: 100px;
+}
+.sommet{
+    font-size: 23px;
+    text-align: center;
+    border-radius: 100px;
+}
+input{
+    border-radius: 40px;
+    background: transparent;
+    color: black;
+}
+
+.inscription{
+    font-weight: bold;
+}
+select{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-radius: 100px;
+    background-color: transparent;
+}
+.option{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-radius: 100px;
+    background-color: transparent;
+}
+.confirmation{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+}

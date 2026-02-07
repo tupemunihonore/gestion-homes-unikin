@@ -1,0 +1,27 @@
+*{
+   font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}
+.header{
+display: flex;
+background-color: black;
+justify-content: space-between;
+align-items: center;
+color: white;
+position: relative;
+margin: 5px;
+}
+.menu a{
+    text-align: right;
+    margin: 20px;
+}
+.menu a :hover{
+    color: red;
+    font-weight: bold;
+}
+.baniere{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
